@@ -1,0 +1,51 @@
+##usersData.wtemp
+#sample for checking 
+if our file actually works #
+
+[ 
+userName = (
+type = string,
+default = "Dozie",
+enum("Dozie", "james", "chris")
+)
+role = (
+type = string,
+default = "user"
+enum("Dozie", "james", "chris")
+) 
+fullname = string
+balance = integer
+verified = boolean
+married = boolean
+
+brave = (
+type = boolean,
+default = true
+enum(
+"Dozie", 
+"james", 
+"chris"
+)
+
+) 
+
+
+userName = "Dozie"
+fullname = "Dozie Emeh"
+balance = 400
+verified = false
+married = no
+
+real = (
+default = true
+)
+
+]
+
+verified = false
+married = no
+ 
+
+
+
+ 
